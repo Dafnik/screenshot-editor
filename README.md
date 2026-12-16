@@ -73,43 +73,32 @@ It supports two workflows:
 ## Tech Stack
 
 - React 19 + TypeScript
-- Vite 7
+- Vite+ (Vite 8, Oxlint, and Oxfmt)
 - Zustand for editor state
-- Vitest + Testing Library
+- Vitest 5 + Testing Library
 - Tailwind CSS 4 + Radix UI primitives
 - Tesseract.js for OCR-based detection
 
 ## Getting Started
 
-### Prerequisites
-
-- Node.js 20+
-- `pnpm` (project uses `pnpm@10`)
-
-### Install
+[Install Vite+](https://viteplus.dev/guide/), then run these commands from the repository root.
+Vite+ uses the pnpm version pinned in `package.json`.
 
 ```bash
-pnpm install
-```
-
-### Run locally
-
-```bash
-pnpm start
+vp install
+vp dev
 ```
 
 Open the local URL printed by Vite (typically `http://localhost:5173`).
 
-## Available Scripts
+## Development Commands
 
-- `pnpm start` - start dev server
-- `pnpm build` - build production bundle
-- `pnpm preview` - preview built app locally
-- `pnpm test` - run test suite once
-- `pnpm test:watch` - run tests in watch mode
-- `pnpm typecheck` - run TypeScript checks
-- `pnpm format` - format all files
-- `pnpm format:check` - verify formatting
+- `vp check` - check formatting, lint, and TypeScript types
+- `vp fmt` - format the project
+- `vp test run` - run the test suite once
+- `vp test` - run tests in watch mode during local development
+- `vp run build` - build the production bundle in `dist/`
+- `vp preview` - preview the production build locally
 
 ## Usage Notes
 

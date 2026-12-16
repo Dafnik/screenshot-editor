@@ -4,14 +4,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "test": "vitest run",
-    "test:watch": "vitest",
+    "start": "vp dev",
+    "build": "vp build",
+    "preview": "vp preview",
+    "test": "vp test run",
+    "test:watch": "vp test",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format": "vp fmt .",
+    "format:check": "vp fmt --check ."
   },
   "packageManager": "pnpm@10.33.0",
   "dependencies": {
@@ -40,11 +40,10 @@
     "@vitejs/plugin-react": "6.0.1",
     "babel-plugin-react-compiler": "^1.0.0",
     "jsdom": "29.0.2",
-    "prettier": "3.8.1",
-    "prettier-plugin-tailwindcss": "0.7.2",
     "tailwindcss": "4.2.2",
     "typescript": "^6.0.3",
-    "vite": "8.0.10",
-    "vitest": "4.1.2"
+    "vite": "catalog:",
+    "vitest": "catalog:",
+    "vite-plus": "catalog:"
   }
 }

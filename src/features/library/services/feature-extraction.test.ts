@@ -1,4 +1,4 @@
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it} from 'vite-plus/test';
 import {computeImageFeaturesFromRgba} from '@/features/library/services/feature-extraction';
 
 function createSolidRgba(width: number, height: number, value: number): Uint8ClampedArray {

@@ -1,6 +1,6 @@
 import {fireEvent, render, screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import {describe, expect, it, vi} from 'vitest';
+import {describe, expect, it, vi} from 'vite-plus/test';
 import {EditorLayout} from '@/features/editor/components/layout/editor-layout';
 import {useEditorShortcuts} from '@/features/editor/hooks/use-editor-shortcuts';
 import {useEditorStore} from '@/features/editor/state/use-editor-store';

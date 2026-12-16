@@ -1,6 +1,6 @@
 import {fireEvent, render} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import {describe, expect, it, vi} from 'vitest';
+import {describe, expect, it, vi} from 'vite-plus/test';
 import {DropZone} from '@/components/drop-zone';
 
 describe('DropZone shortcuts', () => {

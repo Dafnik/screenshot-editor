@@ -1,6 +1,6 @@
 import {act, fireEvent, render, screen} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it} from 'vite-plus/test';
 import {EditorLayout} from '@/features/editor/components/layout/editor-layout';
 import {ShortcutsModal} from '@/features/editor/components/modals/shortcuts-modal';
 import {useEditorStore} from '@/features/editor/state/use-editor-store';

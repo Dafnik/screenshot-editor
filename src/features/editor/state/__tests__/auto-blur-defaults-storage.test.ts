@@ -1,4 +1,4 @@
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it} from 'vite-plus/test';
 import {
   AUTO_BLUR_DEFAULTS_STORAGE_KEY,
   loadAutoBlurDefaults,

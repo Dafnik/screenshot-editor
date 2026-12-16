@@ -1,5 +1,5 @@
 import {fireEvent, render} from '@testing-library/react';
-import {describe, expect, it, vi} from 'vitest';
+import {describe, expect, it, vi} from 'vite-plus/test';
 import {useEditorShortcuts} from '@/features/editor/hooks/use-editor-shortcuts';
 import {OPEN_AUTO_BLUR_MENU_EVENT} from '@/features/editor/lib/keyboard';
 import {RESET_PROJECT_SKIP_CONFIRMATION_STORAGE_KEY} from '@/features/editor/state/reset-project-confirmation-storage';

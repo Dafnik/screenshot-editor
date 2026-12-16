@@ -1,5 +1,5 @@
 import {render} from '@testing-library/react';
-import {describe, expect, it, vi} from 'vitest';
+import {describe, expect, it, vi} from 'vite-plus/test';
 import {useCloseOnEscape} from '@/features/editor/hooks/use-close-on-escape';
 
 function Harness({open, onClose}: {open: boolean; onClose: () => void}) {

@@ -1,4 +1,4 @@
-import {beforeEach, describe, expect, it, vi} from 'vitest';
+import {beforeEach, describe, expect, it, vi} from 'vite-plus/test';
 import {classifyByLuminance} from '@/features/editor/services/image-classification';
 
 vi.mock('@/features/editor/services/luminance', () => ({

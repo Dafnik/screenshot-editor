@@ -1,5 +1,5 @@
 import {act, fireEvent, render} from '@testing-library/react';
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it} from 'vite-plus/test';
 import {EditorCanvasRoot} from '@/features/editor/components/canvas/editor-canvas-root';
 import {useEditorStore} from '@/features/editor/state/use-editor-store';
 import {TestResizeObserver} from './editor-canvas-root.test-utils';

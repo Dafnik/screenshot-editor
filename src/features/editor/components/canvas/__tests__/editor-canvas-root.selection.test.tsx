@@ -1,5 +1,5 @@
 import {fireEvent, render} from '@testing-library/react';
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it} from 'vite-plus/test';
 import {EditorCanvasRoot} from '@/features/editor/components/canvas/editor-canvas-root';
 import {useEditorShortcuts} from '@/features/editor/hooks/use-editor-shortcuts';
 import {computeBlurStrokeOutlineRect} from '@/features/editor/lib/blur-box-geometry';

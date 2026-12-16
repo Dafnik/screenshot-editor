@@ -1,5 +1,5 @@
 import {render} from '@testing-library/react';
-import {describe, expect, it, vi} from 'vitest';
+import {describe, expect, it, vi} from 'vite-plus/test';
 import {useOpenUploadShortcut} from '@/features/editor/hooks/use-open-upload-shortcut';
 
 function HookHarness({onOpen, withInput = false}: {onOpen: () => void; withInput?: boolean}) {

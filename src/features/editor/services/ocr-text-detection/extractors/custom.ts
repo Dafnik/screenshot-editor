@@ -13,4 +13,4 @@ export function extractCustomTextFromText(text: string, query: string): string[]
 }
 
 export const OCR_GENERAL_WHITELIST =
-  'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@._%+-()[]{}:/\\\\|#&*\\\'\"!?,$;=<>~` ';
+  'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@._%+-()[]{}:/\\\\|#&*\\\'"!?,$;=<>~` ';

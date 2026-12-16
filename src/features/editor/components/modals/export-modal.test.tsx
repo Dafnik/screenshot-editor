@@ -1,6 +1,6 @@
 import {act, render, screen} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import {afterEach, describe, expect, it, vi} from 'vitest';
+import {afterEach, describe, expect, it, vi} from 'vite-plus/test';
 import {ExportModal} from '@/features/editor/components/modals/export-modal';
 import {useEditorStore} from '@/features/editor/state/use-editor-store';
 

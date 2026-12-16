@@ -1,6 +1,6 @@
 import {act, fireEvent, render, screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import {beforeEach, describe, expect, it, vi} from 'vitest';
+import {beforeEach, describe, expect, it, vi} from 'vite-plus/test';
 import {TooltipProvider} from '@/components/ui/tooltip';
 import {EditorSidebar} from '@/features/editor/components/sidebar/editor-sidebar';
 import {AUTO_BLUR_DEFAULTS_STORAGE_KEY} from '@/features/editor/state/auto-blur-defaults-storage';
