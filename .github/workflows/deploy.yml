@@ -1,41 +1,46 @@
-name: Deploy to GitHub Pages
+name: pages
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
+
+  pull_request:
+    types: [opened, synchronize, reopened]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  id-token: write # CI identity token for forge-pages
+  pull-requests: write # sticky preview comment
+
+concurrency:
+  group: pages-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v6
-
-      - uses: dafnik/setup-node-pnpm@v5
-        with:
-          install-ignore-scripts: true
-
-      - name: Build app
-        run: pnpm build
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: ./dist
-
   deploy:
-    needs: build
-    runs-on: ubuntu-latest
+    name: Deploy site
+    # Fork PRs get no CI identity token, so they can't deploy a preview.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      name: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'production' }}
+      url: ${{ steps.pages.outputs.url }}
+    runs-on: ubuntu-latest
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
+      - uses: actions/checkout@v7
+
+      - name: setup Vite+
+        uses: voidzero-dev/setup-vp@v1.23.0
+        with:
+          cache: true
+
+      - name: build site
+        run: vp run build
+
+      - name: deploy to forge-pages
+        id: pages
+        uses: forge-pages/action@v0
+        with:
+          server: https://pages.dafnik.dev
+          dir: ./dist/
