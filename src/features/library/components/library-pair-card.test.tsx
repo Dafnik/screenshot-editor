@@ -1,5 +1,5 @@
 import {render, screen} from '@testing-library/react';
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it} from 'vite-plus/test';
 import {LibraryPairCard} from '@/features/library/components/library-pair-card';
 import type {LibraryImage, LibraryPair} from '@/features/library/types';
 

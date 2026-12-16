@@ -24,6 +24,7 @@
     ":pinVersions",
     "npm:unpublishSafe",
     ":preserveSemverRanges",
-    ":rebaseStalePrs"
+    ":rebaseStalePrs",
+    "group:vitePlus"
   ]
 }

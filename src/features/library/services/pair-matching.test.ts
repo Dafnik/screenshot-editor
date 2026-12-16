@@ -1,4 +1,4 @@
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it} from 'vite-plus/test';
 import {buildLibraryPairs} from '@/features/library/services/pair-matching';
 import type {LibraryImage} from '@/features/library/types';
 

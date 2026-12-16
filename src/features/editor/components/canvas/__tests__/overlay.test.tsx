@@ -1,5 +1,5 @@
 import {render} from '@testing-library/react';
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it} from 'vite-plus/test';
 import {BlurOutlineOverlay} from '@/features/editor/components/canvas/blur-outline-overlay';
 
 describe('BlurOutlineOverlay', () => {
@@ -69,7 +69,7 @@ describe('BlurOutlineOverlay', () => {
       />,
     );
 
-    expect(container.querySelectorAll('[data-testid=\"blur-outline-selected\"]')).toHaveLength(1);
+    expect(container.querySelectorAll('[data-testid="blur-outline-selected"]')).toHaveLength(1);
     expect(getAllByTestId('blur-outline-handle')).toHaveLength(8);
   });
 

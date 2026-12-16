@@ -1,4 +1,4 @@
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it} from 'vite-plus/test';
 import {useEditorStore} from '@/features/editor/state/use-editor-store';
 
 describe('store blur mode actions', () => {

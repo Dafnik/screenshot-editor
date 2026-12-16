@@ -1,4 +1,4 @@
-import {describe, expect, it} from 'vitest';
+import {describe, expect, it} from 'vite-plus/test';
 import {
   RESET_PROJECT_SKIP_CONFIRMATION_STORAGE_KEY,
   loadSkipResetProjectConfirmation,

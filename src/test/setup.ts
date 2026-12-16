@@ -1,5 +1,5 @@
 import '@testing-library/jest-dom/vitest';
-import {afterEach, beforeEach} from 'vitest';
+import {afterEach, beforeEach} from 'vite-plus/test';
 import {cleanup} from '@testing-library/react';
 import {useEditorStore} from '@/features/editor/state/use-editor-store';
 import {saveBlurTemplates} from '@/features/editor/state/blur-templates-storage';

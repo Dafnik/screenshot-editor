@@ -180,7 +180,7 @@ export async function extractFeatures(
 
   const thumbnailSize = options.thumbnailSize ?? DEFAULT_THUMBNAIL_SIZE;
   const concurrency = Math.max(1, options.concurrency ?? DEFAULT_CONCURRENCY);
-  const results: LibraryImage[] = new Array(total);
+  const results: LibraryImage[] = [];
 
   let nextIndex = 0;
   let processed = 0;
